@@ -7,16 +7,6 @@ file without replacing your current buffer. It reads the target file into a
 temporary, read-only scratch buffer, applies Neovim's filetype detection, and
 closes cleanly with a command or configurable keys.
 
-## Features
-
-- Open files in a centered floating window.
-- Prompt for a file path when no argument is provided.
-- Use the current buffer path as the prompt default.
-- Detect filetype from the opened file name.
-- Configure width, height, border, focus, wrapping, title position, and close
-  keys.
-- Close the floating window with `q`, `<Esc>`, or `:FloatingFileClose`.
-
 ## Requirements
 
 - Neovim 0.9 or newer.
@@ -101,15 +91,15 @@ require("floating_file").setup({
 
 ### Options
 
-| Option | Type | Default | Description |
-| --- | --- | --- | --- |
-| `width` | `number` | `0.8` | Floating window width. Values between `0` and `1` are treated as a percentage of the editor width. |
-| `height` | `number` | `0.8` | Floating window height. Values between `0` and `1` are treated as a percentage of the editor height. |
-| `border` | `string` or `table` | `"rounded"` | Border style passed to `nvim_open_win()`. |
-| `title_pos` | `string` | `"center"` | Floating window title position. |
-| `focus` | `boolean` | `true` | Focus the floating window after opening it. |
-| `wrap` | `boolean` | `false` | Enable line wrapping in the floating window. |
-| `close_keys` | `string[]` | `{ "q", "<Esc>" }` | Normal-mode keys mapped in the floating buffer to close the window. |
+| Option       | Type                | Default            | Description                                                                                          |
+| ------------ | ------------------- | ------------------ | ---------------------------------------------------------------------------------------------------- |
+| `width`      | `number`            | `0.8`              | Floating window width. Values between `0` and `1` are treated as a percentage of the editor width.   |
+| `height`     | `number`            | `0.8`              | Floating window height. Values between `0` and `1` are treated as a percentage of the editor height. |
+| `border`     | `string` or `table` | `"rounded"`        | Border style passed to `nvim_open_win()`.                                                            |
+| `title_pos`  | `string`            | `"center"`         | Floating window title position.                                                                      |
+| `focus`      | `boolean`           | `true`             | Focus the floating window after opening it.                                                          |
+| `wrap`       | `boolean`           | `false`            | Enable line wrapping in the floating window.                                                         |
+| `close_keys` | `string[]`          | `{ "q", "<Esc>" }` | Normal-mode keys mapped in the floating buffer to close the window.                                  |
 
 ## Lua API
 
